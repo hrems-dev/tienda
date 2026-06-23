@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="product_laptop" model="product.template">
+        <field name="name">Laptop Pro 14</field>
+        <field name="type">consu</field>
+        <field name="sale_ok">True</field>
+        <field name="purchase_ok">False</field>
+        <field name="list_price">2599.00</field>
+        <field name="standard_price">2100.00</field>
+        <field name="website_published">True</field>
+        <field name="public_categ_ids" eval="[(6, 0, [ref('cat_tecnologia')])]"/>
+        <field name="description_sale">Laptop ligera para clases virtuales, programación y trabajo académico.</field>
+        <field name="website_description"><![CDATA[
+            <section>
+                <h3>Laptop Pro 14</h3>
+                <p>Equipo recomendado para estudiantes, programadores y emprendedores. Ideal para clases virtuales, desarrollo web, ofimática y proyectos universitarios.</p>
+                <ul>
+                    <li>Pantalla de 14 pulgadas</li>
+                    <li>Diseño ligero</li>
+                    <li>Buena autonomía para estudio</li>
+                </ul>
+            </section>
+        ]]></field>
+        <field name="image_1920" type="base64" file="tienda_comercio_demo/static/src/img/laptop.png"/>
+    </record>
+
+    <record id="image_laptop_extra" model="product.image">
+        <field name="name">Laptop Pro 14 - Vista adicional</field>
+        <field name="product_tmpl_id" ref="product_laptop"/>
+        <field name="image_1920" type="base64" file="tienda_comercio_demo/static/src/img/laptop_extra.png"/>
+    </record>
+
+    <record id="product_teclado" model="product.template">
+        <field name="name">Teclado Mecánico Compacto</field>
+        <field name="type">consu</field>
+        <field name="sale_ok">True</field>
+        <field name="purchase_ok">False</field>
+        <field name="list_price">149.90</field>
+        <field name="standard_price">95.00</field>
+        <field name="website_published">True</field>
+        <field name="public_categ_ids" eval="[(6, 0, [ref('cat_accesorios'), ref('cat_oficina')])]"/>
+        <field name="description_sale">Teclado cómodo para estudiar, programar y trabajar.</field>
+        <field name="website_description"><![CDATA[
+            <h3>Teclado Mecánico Compacto</h3>
+            <p>Diseñado para usuarios que escriben bastante, desarrollan código o realizan trabajos académicos.</p>
+        ]]></field>
+        <field name="image_1920" type="base64" file="tienda_comercio_demo/static/src/img/teclado.png"/>
+    </record>
+
+    <record id="product_mouse" model="product.template">
+        <field name="name">Mouse Inalámbrico</field>
+        <field name="type">consu</field>
+        <field name="sale_ok">True</field>
+        <field name="purchase_ok">False</field>
+        <field name="list_price">69.90</field>
+        <field name="standard_price">40.00</field>
+        <field name="website_published">True</field>
+        <field name="public_categ_ids" eval="[(6, 0, [ref('cat_accesorios')])]"/>
+        <field name="description_sale">Mouse ergonómico para oficina, clases y uso diario.</field>
+        <field name="website_description"><![CDATA[
+            <h3>Mouse Inalámbrico</h3>
+            <p>Accesorio práctico para mejorar la productividad en computadora o laptop.</p>
+        ]]></field>
+        <field name="image_1920" type="base64" file="tienda_comercio_demo/static/src/img/mouse.png"/>
+    </record>
+
+    <record id="product_monitor" model="product.template">
+        <field name="name">Monitor 24 pulgadas Full HD</field>
+        <field name="type">consu</field>
+        <field name="sale_ok">True</field>
+        <field name="purchase_ok">False</field>
+        <field name="list_price">599.00</field>
+        <field name="standard_price">430.00</field>
+        <field name="website_published">True</field>
+        <field name="public_categ_ids" eval="[(6, 0, [ref('cat_tecnologia'), ref('cat_oficina')])]"/>
+        <field name="description_sale">Monitor ideal para estudiar, programar y trabajar con varias ventanas.</field>
+        <field name="website_description"><![CDATA[
+            <h3>Monitor 24 pulgadas Full HD</h3>
+            <p>Mejora tu espacio de estudio con una pantalla amplia para trabajos, clases y programación.</p>
+        ]]></field>
+        <field name="image_1920" type="base64" file="tienda_comercio_demo/static/src/img/monitor.png"/>
+    </record>
+
+    <record id="image_monitor_extra" model="product.image">
+        <field name="name">Monitor 24 - Vista adicional</field>
+        <field name="product_tmpl_id" ref="product_monitor"/>
+        <field name="image_1920" type="base64" file="tienda_comercio_demo/static/src/img/monitor_extra.png"/>
+    </record>
+
+    <record id="product_audifonos" model="product.template">
+        <field name="name">Audífonos Bluetooth</field>
+        <field name="type">consu</field>
+        <field name="sale_ok">True</field>
+        <field name="purchase_ok">False</field>
+        <field name="list_price">129.90</field>
+        <field name="standard_price">80.00</field>
+        <field name="website_published">True</field>
+        <field name="public_categ_ids" eval="[(6, 0, [ref('cat_accesorios')])]"/>
+        <field name="description_sale">Audífonos para clases virtuales, reuniones y entretenimiento.</field>
+        <field name="website_description"><![CDATA[
+            <h3>Audífonos Bluetooth</h3>
+            <p>Sonido claro para estudiar, asistir a clases virtuales y escuchar contenido multimedia.</p>
+        ]]></field>
+        <field name="image_1920" type="base64" file="tienda_comercio_demo/static/src/img/audifonos.png"/>
+    </record>
+
+    <record id="product_mochila" model="product.template">
+        <field name="name">Mochila Ejecutiva para Laptop</field>
+        <field name="type">consu</field>
+        <field name="sale_ok">True</field>
+        <field name="purchase_ok">False</field>
+        <field name="list_price">189.90</field>
+        <field name="standard_price">120.00</field>
+        <field name="website_published">True</field>
+        <field name="public_categ_ids" eval="[(6, 0, [ref('cat_oficina')])]"/>
+        <field name="description_sale">Mochila resistente para laptop, cuadernos y accesorios.</field>
+        <field name="website_description"><![CDATA[
+            <h3>Mochila Ejecutiva para Laptop</h3>
+            <p>Organiza tu laptop, accesorios y materiales de estudio con comodidad y seguridad.</p>
+        ]]></field>
+        <field name="image_1920" type="base64" file="tienda_comercio_demo/static/src/img/mochila.png"/>
+    </record>
+
+</odoo>

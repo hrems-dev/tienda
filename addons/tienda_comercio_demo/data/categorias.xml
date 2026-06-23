@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="cat_tecnologia" model="product.public.category">
+        <field name="name">Tecnología</field>
+    </record>
+
+    <record id="cat_accesorios" model="product.public.category">
+        <field name="name">Accesorios</field>
+    </record>
+
+    <record id="cat_oficina" model="product.public.category">
+        <field name="name">Oficina y estudio</field>
+    </record>
+</odoo>
